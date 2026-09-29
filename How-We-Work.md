@@ -2,7 +2,13 @@
 
 ## Team
 
-Marieke (PO), Lotte (data science), Youssef (ML engineering). Tom (Retention) and Ana (Compliance) join reviews.
+**Current team (as of Sprint 3):**
+- Marieke De Vries (PO)
+- kimzed, theunis, AdamAlansary, swachmann, jasperkrebbers (engineering)
+- Tom Verhoeven (Retention) and Ana Costa (Compliance) join reviews
+
+**Previous team (Sprint 1–2):**
+- Lotte Peeters (data science), Youssef Amrani (ML engineering)
 
 ## Sprint cadence
 
@@ -15,7 +21,7 @@ Marieke (PO), Lotte (data science), Youssef (ML engineering). Tom (Retention) an
 
 ## Tools
 
-- **GitHub Project "Tulip Churn Board"** for backlog and sprints. Columns: Backlog → Ready → In progress → In review → Done
+- **GitHub Project "Tulip Churn Board"** for backlog and sprints. Columns: Backlog → In refinement → Ready → In progress → In review → Done
 - **GitHub issues** for epics, features, PBIs and bugs (issue types + sub-issues)
 - **GitHub Wiki** (this space) for documentation, decisions and meeting notes
 - **AI coding assistants** (Claude Code, Codex) connected to GitHub. Conventions for them are in `CLAUDE.md` in the repo

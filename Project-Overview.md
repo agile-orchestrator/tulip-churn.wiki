@@ -26,8 +26,9 @@ About one in five retail customers leaves Tulip Bank each year. The Retention te
 | Product Owner (Retail Banking) | Marieke De Vries | Owns the backlog, prioritises value for the Retention team |
 | Retention team lead | Tom Verhoeven | Primary user of the at-risk list |
 | Compliance officer | Ana Costa | Model governance, GDPR, fairness |
-| Data scientist | Lotte Peeters | Data, features, model |
-| ML engineer | Youssef Amrani | API, CI, deployment |
+| Engineering team (Sprint 3+) | kimzed, theunis, AdamAlansary, swachmann, jasperkrebbers | Data, features, model, API, CI, deployment |
+| Data scientist (Sprint 1–2) | Lotte Peeters | Data, features, model (previous team) |
+| ML engineer (Sprint 1–2) | Youssef Amrani | API, CI, deployment (previous team) |
 
 ## Scope
 
@@ -38,4 +39,6 @@ About one in five retail customers leaves Tulip Bank each year. The Retention te
 
 - Sprint 1 (2026-08-31 to 2026-09-13): data pipeline, baseline model, CI
 - Sprint 2 (2026-09-14 to 2026-09-27): scoring API, audit logging, container, model card
+- Sprint 3 (2026-09-28 to 2026-10-11): fix target leakage, reproducible training, wiki migration
+- Sprint 4 (2026-10-12 to 2026-10-25): planned
 - Pilot with the Retention team: November 2026
