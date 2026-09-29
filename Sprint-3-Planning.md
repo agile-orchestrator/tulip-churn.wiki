@@ -1,7 +1,7 @@
 # 🗓️ Sprint 3 Planning
 
 **Date:** 2026-09-29
-**Attendees:** kimzed, theunis, AdamAlansary, swachmann, jasperkrebbers
+**Attendees:** engineering team
 **Processed to backlog:** yes (sprint planning session)
 
 **Planning for: Sprint 3** (2026-09-28 to 2026-10-11), the sprint already in progress. The new team arrived mid-sprint, so this planning covers the days left in Sprint 3, not the next sprint. Sprint board: [Sprint 3](https://github.com/orgs/agile-orchestrator/projects/1/views/4)
@@ -9,7 +9,7 @@
 ## Context
 
 - Sprint 3: 2026-09-28 to 2026-10-11. Planning held one day late, on 2026-09-29.
-- New team: the previous team has left. Four new engineers joined: theunis, AdamAlansary, swachmann, jasperkrebbers.
+- New team: the previous team has left. Four new engineers joined.
 - Deadline: pilot with the German Retention team in November 2026 (see [[Q4-Goals-with-the-PO]] and the [[Project-Overview]]). That leaves Sprint 3, Sprint 4 (2026-10-12 to 2026-10-25) and part of Sprint 5 before the pilot.
 
 ## Capacity
