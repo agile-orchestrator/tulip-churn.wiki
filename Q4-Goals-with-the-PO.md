@@ -3,6 +3,7 @@
 **Date:** 2026-09-15
 **Type:** Stakeholder meeting
 **Attendees:** Marieke De Vries (PO), Lotte Peeters (Data science), Youssef Amrani (ML engineering)
+**Processed to backlog:** no
 
 ## Transcript
 

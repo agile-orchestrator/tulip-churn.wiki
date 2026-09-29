@@ -3,6 +3,7 @@
 **Date:** 2026-09-18
 **Type:** Stakeholder meeting
 **Attendees:** Tom Verhoeven (Retention lead), Marieke De Vries (PO), Ana Costa (Compliance)
+**Processed to backlog:** no
 
 ## Transcript
 

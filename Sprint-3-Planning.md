@@ -2,6 +2,7 @@
 
 **Date:** 2026-09-29
 **Attendees:** kimzed, theunis, AdamAlansary, swachmann, jasperkrebbers
+**Processed to backlog:** yes (sprint planning session)
 
 **Planning for: Sprint 3** (2026-09-28 to 2026-10-11), the sprint already in progress. The new team arrived mid-sprint, so this planning covers the days left in Sprint 3, not the next sprint. Sprint board: [Sprint 3](https://github.com/orgs/agile-orchestrator/projects/1/views/4)
 
