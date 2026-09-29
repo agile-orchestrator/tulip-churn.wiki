@@ -17,10 +17,10 @@
 
 ## Documentation
 
-- [[Project Overview]]
-- [[Data Dictionary]]
-- [[Definition of Ready]]
-- [[Definition of Done]]
-- [[ADR-001: Use FastAPI for the scoring service]]
-- [[Model Card Template]]
-- [[How We Work]]
+- [[Project-Overview]]
+- [[Data-Dictionary]]
+- [[Definition-of-Ready]]
+- [[Definition-of-Done]]
+- [[ADR-001-Use-FastAPI-for-the-scoring-service]]
+- [[Model-Card-Template]]
+- [[How-We-Work]]
