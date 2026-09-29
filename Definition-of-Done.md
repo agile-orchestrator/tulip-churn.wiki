@@ -18,7 +18,7 @@ A backlog item is **Done** when all of the following are true.
 
 ## Documentation
 
-- [ ] README or Notion pages updated if behaviour changed
+- [ ] README or wiki pages updated if behaviour changed
 - [ ] Architecture decisions recorded as an ADR
 
 ## Board

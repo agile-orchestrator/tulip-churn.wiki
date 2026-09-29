@@ -17,8 +17,8 @@ Marieke (PO), Lotte (data science), Youssef (ML engineering). Tom (Retention) an
 
 - **GitHub Project "Tulip Churn Board"** for backlog and sprints. Columns: Backlog → Ready → In progress → In review → Done
 - **GitHub issues** for epics, features, PBIs and bugs (issue types + sub-issues)
-- **Notion** (this space) for documentation, decisions and meeting notes
-- **AI coding assistants** (Claude Code, Codex) connected to GitHub and Notion. Conventions for them are in `CLAUDE.md` in the repo
+- **GitHub Wiki** (this space) for documentation, decisions and meeting notes
+- **AI coding assistants** (Claude Code, Codex) connected to GitHub. Conventions for them are in `CLAUDE.md` in the repo
 
 ## Conventions
 

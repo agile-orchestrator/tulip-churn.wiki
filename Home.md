@@ -11,7 +11,7 @@
 
 ## Status
 
-- **Current sprint:** Sprint 2 (2026-09-14 to 2026-09-27)
+- **Current sprint:** Sprint 3 (2026-09-28 to 2026-10-11)
 - **Epic:** Churn early-warning v1 (in progress)
 - **Next milestone:** Compliance review of the model card before pilot with the Retention team
 

@@ -28,4 +28,4 @@ Source: monthly customer extract from the core banking system (`Churn_Modelling.
 | `BalanceToSalary` | Balance / EstimatedSalary | `features.py` |
 | `ZeroBalance` | 1 if Balance = 0 | `features.py` |
 | `AgeBand` | <30, 30–39, 40–49, 50–59, 60+ | `features.py` |
-| `AccountClosureRequested` | 1 if the customer asked their branch to close an account (CRM flag) | `features.py` (added in PR #22) |
+| ~~`AccountClosureRequested`~~ | **Removed (PR #38).** It was derived from the target `Exited`, so it leaked the answer at training time and was always 0 at scoring time. Do not reintroduce it; a real CRM flag would need to be available at scoring time. | ~~`features.py`~~ |
