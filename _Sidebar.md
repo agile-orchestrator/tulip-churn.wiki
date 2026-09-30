@@ -15,6 +15,7 @@
 ### Architecture & Decisions
 
 - [ADR-001: Use FastAPI](ADR-001-Use-FastAPI-for-the-scoring-service)
+- [ADR-002: Keep gradient boosting](ADR-002-Keep-gradient-boosting-as-the-churn-model)
 - [Model Card Template](Model-Card-Template)
 
 ### Meeting Notes
